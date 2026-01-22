@@ -1,0 +1,47 @@
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: gray;
+}
+.conteiner{
+     min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 1fr;
+    grid-template-rows: 10% 1fr 5%;
+    grid-template-areas: 
+    "header  header header header"
+    "sidebar  main  main aside"
+    "footer footer footer aside";
+    position: relative;
+   font-size: large;
+   text-align: center;
+        }
+
+        @media (max-width: 900px){
+
+  .conteiner {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "aside"
+      "footer";
+
+    font-size: medium;
+  }
+}
+
+
+//pagina de serviços
+
+body{
+  margin: 0%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+

@@ -1,0 +1,46 @@
+@use 'variaveis';
+
+.main{
+    grid-area: main;
+
+    &__titulo{
+        font-size:variaveis.$titulos;
+        padding:variaveis.$espacamento-padrao;
+         text-shadow: blue 2px 4px 0px;
+    }
+
+    &__paragrafo{
+        font-size: variaveis.$fontes-padrao;
+        word-spacing: 2px;
+         line-height: 1.6;
+}
+    }
+
+    @media (max-width:900px){
+         .main .main__tutulo{
+    font-size: 20px;
+
+    &__paragrafo{
+        font-size:variaveis.$fontes-padrao *2;
+    }
+  }
+    }
+
+
+
+    //pagina de serviços
+
+    .main__servicos{
+  flex: 1;
+  max-width: 900px;
+  padding:20px;
+  margin: auto;
+    }
+    
+  .main__item{
+      background-color: #2a3858;
+  border-radius:variaveis.$bordas-padrao;
+ padding:variaveis.$espacamento-padrao;
+ margin-bottom: 18px;
+ font-size:variaveis.$fontes-padrao;
+  }

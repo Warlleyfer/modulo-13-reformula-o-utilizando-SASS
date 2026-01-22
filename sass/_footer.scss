@@ -1,0 +1,30 @@
+@use 'variaveis';
+.footer{
+    grid-area: footer;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+  background: variaveis.$background-gradiend;
+   color: white;
+   font-size: 12px *3;
+   text-shadow: rgb(0, 0, 0) 4px 3px 2px;
+}
+
+@media (max-width:900px){
+    .footer{
+        font-size: variaveis.$fontes-padrao;
+        padding:variaveis.$espacamento-padrao;
+        text-align: center;
+    }
+}
+
+.footer__servicos{
+      background-color: #020617;
+      text-align: center;
+      padding: 10px;
+      font-size: 28px;
+      position: fixed ;
+      bottom: 0;
+      width: 100%;
+      color:white
+    }

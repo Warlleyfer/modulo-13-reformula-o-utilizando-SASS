@@ -1,0 +1,47 @@
+
+@use 'variaveis';
+.aside{
+    grid-area: aside;
+    border: 1px solid;
+    
+    &__list{
+        background:variaveis.$background-gradiend;
+          max-width: 100%;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:baseline;
+    flex-direction: column;
+   list-style: none;
+    }
+
+&__item{
+    padding:5px;
+    border: solid 1px;
+    border-radius: 5px;
+    background-color: #fff;
+    width: 100%;
+}
+
+&__title{
+     color:  #ffffff;
+    background:variaveis.$background-gradiend;
+    font-size:variaveis.$fontes-padrao;
+}
+}
+
+@media (max-width:900px){
+    .aside{
+
+        &__list{
+            align-items: center;
+        }
+
+        &__item{
+            width: 100%;
+            margin-bottom: 5px;
+        }
+
+
+    }
+}

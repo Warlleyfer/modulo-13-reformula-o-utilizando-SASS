@@ -1,0 +1,48 @@
+.form{
+     width: 500px; 
+  padding: 35px;
+  background-color: #112868; 
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  color: white;
+  text-align: center; 
+
+  &__title{
+    margin-bottom: 25px;
+  font-size: 32px;
+  color: #fff;
+  }
+
+  &__label{
+     display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-align: left;
+  }
+
+  &__textArea,&__input{
+     width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  }
+
+  &__button{
+      width: 100%;
+  padding: 15px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover{
+    background-color: red;
+  }
+  }
+}
